@@ -1,0 +1,60 @@
+body {
+    background-image: linear-gradient(to right, #f8f0f2, #69c7ec62);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+#container {
+    width: 400px;
+    height: auto;
+    margin: auto;
+    border-radius: 8px;
+    background-color: white;
+}
+
+#container h2 {
+    text-align: center;
+}
+
+#task-input {
+    width: 340px;
+    height: 25px;
+    margin-left: 25px;
+    font-size: 15px;
+    border-radius: 6px;
+    border: 1px solid gray;
+}
+
+.add-btn {
+    width: 345px;
+    height: 25px;
+    margin: 7px 0px 0px 25px;
+    border-radius: 6px;
+    border: 1px solid gray;
+    background-image: linear-gradient(to right, #7F00FF, #E100FF);
+    cursor: pointer;
+}
+
+ul li {
+    list-style: none;
+    font-size: 17px;
+    padding: 12px 8px 12px 45px;
+    cursor: pointer;
+    position: relative;
+}
+
+.check-box {
+    position: absolute;
+    margin-left: -30px;
+    height: 20px;
+    width: 20px;
+}
+
+ul li span {
+    margin-left: 8px;
+    transition: 0.3s;
+}
+
+ul li.checked span {
+    text-decoration: line-through;
+    color: gray;
+}
